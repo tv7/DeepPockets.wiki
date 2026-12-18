@@ -1,3 +1,5 @@
+<p align="center"><img src="https://github.com/tv7/DeepPockets/raw/main/docs/img/logo.png" alt="Deep Pockets" width="560"></p>
+
 # Deep Pockets
 
 Everything you own in GTA VI, on one screen: weapons, clothes, items, Loadouts and your collection, for Jason and for Lucia.
