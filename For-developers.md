@@ -16,6 +16,7 @@
 | `ui`, `ui_draw`, `ui_input` | The screen: a page of 1280 x 720, whatever your screen is. |
 | `art`, `steady`, `refill` | The game's own pictures anywhere on the screen, without flicker. |
 | `mouse`, `padblock` | Keyboard, mouse and controller while the screen is open; the game sees an untouched controller, and the layer's mouse look gets no movement (its `GetRawInputData` import). |
+| `keys` | The player's own keys and buttons: the ini lines, swaps, and what a key means to the screen. |
 | `gipad`, `gistub` | Every pad through the game's own GameInput reading (after Kerosene's `pads.cpp`): reads the real pad, PlayStation ones too, and holds it back while the screen is open. |
 | `hide` | Guns on your back out of sight. |
 | `photos` | Starts the picture maker and shows each picture as it arrives. |

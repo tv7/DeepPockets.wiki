@@ -25,6 +25,26 @@ whichever you used last.
 **A PlayStation controller:** the hints show its own buttons. A is ✕, B is ○, X is □, Y is △, LB and RB are L1 and R1,
 LT and RT are L2 and R2, the stick presses are L3 and R3, View is Share (Create on a DualSense). To set one up, see [Installing](Installing#a-playstation-controller).
 
+## Your own keys
+Every key and button in the table can be changed, for example when another mod already uses N.
+
+**In the game:** the cog at the top right, then **Keys** or **Controller buttons**. Pick an action and press the new key or
+button. If another action already has it, the two swap, so one key never does two things. **Back to the usual ones** resets
+the page. Esc, a click, or waiting 10 seconds leaves a choice as it was.
+
+**Before starting the game:** `DeepPockets.ini` next to the mod has a line for each one, for example:
+```
+key open F7        open and close with F7 instead of N
+key second G       the second action on G instead of X
+pad hold LB        open with LB + down instead of RB + down
+pad do Y           Y does what A did (A takes Y's job)
+```
+Key names: A to Z, 0 to 9, F1 to F24, NUM0 to NUM9, `[ ] / ; = , - . ` \ '`, INSERT, DELETE, HOME, END.
+Buttons: A B X Y LB RB LT RT LS RS VIEW MENU UP DOWN LEFT RIGHT. A line that makes no sense is skipped.
+
+These always keep their job, so you can't lock yourself out: the arrows, Enter, Space, Esc, Backspace and Tab, and the d-pad
+on the screen. The hints on screen show your own keys.
+
 ## The mouse
 Everything can be clicked. You can also drag:
 - a gun onto a place on you, or off you to put it away,

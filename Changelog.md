@@ -2,6 +2,11 @@
 
 All downloads: [Releases](https://github.com/tv7/DeepPockets/releases).
 
+## 1.7.0
+- **Choose your own keys and controller buttons**, in Settings (Keys, Controller buttons) or in `DeepPockets.ini`
+  (`key open F7`). A key another action has swaps with it. See [Controls](Controls#your-own-keys).
+- The hints on screen show your own keys.
+
 ## 1.6.0
 - **Runs on VODKA** (0.8.1, with VISE 0.9.0). It finds the game folder by itself there. See [Installing](Installing).
 - **PlayStation controllers:** DualShock 4 and DualSense, also when the layer reads them itself. The hints show ✕ ○ □ △, L1, R1, Share.

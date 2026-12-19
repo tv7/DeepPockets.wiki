@@ -10,6 +10,7 @@ Start with the log: `ViceHook.log` in the `mods` folder, or on VODKA `vise.log` 
 | `[DeepPockets] ready`, but N does nothing | Click once in the game window. The screen also waits during cutscenes, arrests and loading screens. |
 | A PlayStation controller does nothing in the game (AMER) | Turn on PlayStation controller support in the AMER launcher and restart. |
 | Two mouse pointers while the screen is open (AMER) | Close the screen, click once in the game, open it again. AMER hides its pointer after a click in the game. |
+| N (or RB + down) is already used by another mod | Pick other keys: see [Your own keys](Controls#your-own-keys). |
 | A note like *Not while swimming* | On purpose: see [Safety](Safety). |
 | Plain icons instead of pictures | Look for `no new pictures:` in the log. It says what's missing, most often `DeepPocketsPictures.exe` in `mods/DeepPockets`. |
 | Pictures of the wrong game folder | See *Where it finds the game* on [Pictures](Pictures). |

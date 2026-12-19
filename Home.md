@@ -12,7 +12,7 @@ Xbox and PlayStation controllers, keyboard and mouse.
 
 ## Start here
 - **[Installing](Installing)**: what you need and the five steps, on AMER, larp or VODKA.
-- **[Controls](Controls)**: every key, the mouse, the controller, the settings.
+- **[Controls](Controls)**: every key, the mouse, the controller, the settings, and choosing your own keys.
 
 ## Using it
 - **[The five tabs](The-five-tabs)**: Weapons, Clothes, Items, Loadouts, Collection.
