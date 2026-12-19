@@ -39,7 +39,7 @@ key second G       the second action on G instead of X
 pad hold LB        open with LB + down instead of RB + down
 pad do Y           Y does what A did (A takes Y's job)
 ```
-Key names: A to Z, 0 to 9, F1 to F24, NUM0 to NUM9, `[ ] / ; = , - . ` \ '`, INSERT, DELETE, HOME, END.
+Key names: A to Z, 0 to 9, F1 to F24, NUM0 to NUM9, `` [ ] / ; = , - . ` \ ' ``, INSERT, DELETE, HOME, END.
 Buttons: A B X Y LB RB LT RT LS RS VIEW MENU UP DOWN LEFT RIGHT. A line that makes no sense is skipped.
 
 These always keep their job, so you can't lock yourself out: the arrows, Enter, Space, Esc, Backspace and Tab, and the d-pad
