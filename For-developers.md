@@ -15,7 +15,8 @@
 | `cam` | The camera in front of your character. |
 | `ui`, `ui_draw`, `ui_input` | The screen: a page of 1280 x 720, whatever your screen is. |
 | `art`, `steady`, `refill` | The game's own pictures anywhere on the screen, without flicker. |
-| `mouse`, `padblock` | Keyboard, mouse and controller while the screen is open; the game sees an untouched controller. |
+| `mouse`, `padblock` | Keyboard, mouse and controller while the screen is open; the game sees an untouched controller, and the layer's mouse look gets no movement (its `GetRawInputData` import). |
+| `gipad`, `gistub` | Every pad through the game's own GameInput reading (after Kerosene's `pads.cpp`): reads the real pad, PlayStation ones too, and holds it back while the screen is open. |
 | `hide` | Guns on your back out of sight. |
 | `photos` | Starts the picture maker and shows each picture as it arrives. |
 | `pictures/` | The picture maker: reads the game's archives and textures, draws each model, writes 256 x 256 PNGs. `recipes.json.gz`: numbers only. |

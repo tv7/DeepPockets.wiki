@@ -9,6 +9,7 @@
 | Move | Arrow keys or **WASD** | D-pad or left stick |
 | Do it: carry, wear, use | **Enter** or double click | **A** |
 | Second action: put away, give | **X** | **X** |
+| Third action: take from Lucia or Jason | **T** | Hold **X** |
 | More actions | **M** or right click | Hold **A** |
 | Favourite | **F** | **Y** |
 | Undo | **U** | Press the left stick |
@@ -21,6 +22,9 @@
 The keys you can press are always shown at the bottom of the screen, as keyboard keys or controller buttons,
 whichever you used last.
 
+**A PlayStation controller:** the hints show its own buttons. A is ✕, B is ○, X is □, Y is △, LB and RB are L1 and R1,
+LT and RT are L2 and R2, the stick presses are L3 and R3, View is Share (Create on a DualSense). To set one up, see [Installing](Installing#a-playstation-controller).
+
 ## The mouse
 Everything can be clicked. You can also drag:
 - a gun onto a place on you, or off you to put it away,
@@ -31,7 +35,8 @@ Everything can be clicked. You can also drag:
 Double click does the main action, right click opens More.
 
 ## While the screen is open
-Your controller and keyboard work only the screen: the game doesn't see them, so you won't move, shoot or take out the phone.
+Your controller, keyboard and mouse work only the screen: the game doesn't see them, so you won't move, shoot, turn the camera
+or take out the phone. This holds for any controller, Xbox or PlayStation.
 The world itself goes on. See [Safety](Safety).
 
 ## Settings

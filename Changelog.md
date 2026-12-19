@@ -2,6 +2,13 @@
 
 All downloads: [Releases](https://github.com/tv7/DeepPockets/releases).
 
+## 1.6.0
+- **Runs on VODKA** (0.8.1, with VISE 0.9.0). It finds the game folder by itself there. See [Installing](Installing).
+- **PlayStation controllers:** DualShock 4 and DualSense, also when the layer reads them itself. The hints show ✕ ○ □ △, L1, R1, Share.
+  On AMER, turn on PlayStation controller support in the launcher.
+- While the screen is open the game gets no controller input and no mouse movement: the camera and your character stay still.
+- An item's third action, like *Take from Lucia*, has a key: **T**, or hold **X** on a controller.
+
 ## 1.5.1
 - A first install makes every picture once, watch faces included. Tried from an empty start: 136 pictures in 13 seconds.
 

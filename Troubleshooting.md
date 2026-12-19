@@ -1,13 +1,15 @@
 # Troubleshooting
 
-Start with `ViceHook.log` in the `mods` folder. Look for lines with `DeepPockets`.
+Start with the log: `ViceHook.log` in the `mods` folder, or on VODKA `vise.log` next to `vodka.exe`. Look for lines with `DeepPockets`.
 
 | What you see | What to do |
 |---|---|
-| There is no `ViceHook.log` | ViceHook isn't running. See step 2 of [Installing](Installing). |
-| The log doesn't mention DeepPockets | `DeepPockets.asi` is in another folder than `ViceHook.dll`. |
+| There is no `ViceHook.log` (or `vise.log`) | The loader isn't running. See step 2 of [Installing](Installing). |
+| The log doesn't mention DeepPockets | `DeepPockets.asi` is in the wrong folder: next to `ViceHook.dll`, or on VODKA in `plugins`. |
 | `[DeepPockets] off: ...` | Your game isn't version 1.0.2.1. |
 | `[DeepPockets] ready`, but N does nothing | Click once in the game window. The screen also waits during cutscenes, arrests and loading screens. |
+| A PlayStation controller does nothing in the game (AMER) | Turn on PlayStation controller support in the AMER launcher and restart. |
+| Two mouse pointers while the screen is open (AMER) | Close the screen, click once in the game, open it again. AMER hides its pointer after a click in the game. |
 | A note like *Not while swimming* | On purpose: see [Safety](Safety). |
 | Plain icons instead of pictures | Look for `no new pictures:` in the log. It says what's missing, most often `DeepPocketsPictures.exe` in `mods/DeepPockets`. |
 | Pictures of the wrong game folder | See *Where it finds the game* on [Pictures](Pictures). |
@@ -31,4 +33,4 @@ own picture, drawn above the mod.
 
 ## Report a problem
 [Open an issue](https://github.com/tv7/DeepPockets/issues/new). Say what you pressed, keyboard or controller, and what
-happened. A screenshot and `ViceHook.log` help a lot.
+happened. A screenshot and the log help a lot.

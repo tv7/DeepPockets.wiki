@@ -3,14 +3,15 @@
 # Deep Pockets
 
 Everything you own in GTA VI, on one screen: weapons, clothes, items, Loadouts and your collection, for Jason and for Lucia.
-A plugin for [ViceHook](https://github.com/0x000NULL/vicehook), for offline story mode.
+For AMER and larp (through [ViceHook](https://github.com/0x000NULL/vicehook)) and VODKA (through [VISE](https://github.com/letilav0/VISE)), for offline story mode.
+Xbox and PlayStation controllers, keyboard and mouse.
 
 ![The Weapons tab](https://github.com/tv7/DeepPockets/raw/main/docs/img/weapons.jpg)
 
 **[⬇ Download the latest version](https://github.com/tv7/DeepPockets/releases/latest)**
 
 ## Start here
-- **[Installing](Installing)**: what you need and the five steps.
+- **[Installing](Installing)**: what you need and the five steps, on AMER, larp or VODKA.
 - **[Controls](Controls)**: every key, the mouse, the controller, the settings.
 
 ## Using it

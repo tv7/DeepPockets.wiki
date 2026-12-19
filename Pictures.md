@@ -15,7 +15,8 @@ which model belongs to which item.
 **Watches** show their real face: brand, numbers, small dials, date, and hands. Digital watches show their screen.
 
 ## Where it finds the game
-Through AMER's `game-dir.txt`. If your game is somewhere else, put a `game-dir.txt` with the game folder in `mods/DeepPockets`.
+By itself: from AMER's `game-dir.txt`, from the game the layer has loaded, or from VODKA's launcher settings. If it still
+picks the wrong folder, put a `game-dir.txt` with the game folder in the `DeepPockets` folder next to the mod.
 
 ## Something looks wrong?
 Delete that item's PNG from `mods/DeepPockets/pictures` and open the screen again: it's made again. Delete the whole
