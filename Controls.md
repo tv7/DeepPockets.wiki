@@ -32,15 +32,23 @@ Every key and button in the table can be changed, for example when another mod a
 button. If another action already has it, the two swap, so one key never does two things. **Back to the usual ones** resets
 the page. Esc, a click, or waiting 10 seconds leaves a choice as it was.
 
-**Before starting the game:** `DeepPockets.ini` next to the mod has a line for each one, for example:
-```
-key open F7        open and close with F7 instead of N
-key second G       the second action on G instead of X
-pad hold LB        open with LB + down instead of RB + down
-pad do Y           Y does what A did (A takes Y's job)
-```
+**Before starting the game:** open `DeepPockets.ini` next to the mod (in `mods`, or on VODKA in `plugins`), with the game closed.
+- If there's a line `key open N`, change the N to the key you want, for example `key open F7`.
+- If there isn't one yet, add the line at the end. Coming from an older version, the file has no key lines until
+  Deep Pockets 1.7.0 or newer has saved once; adding the line works either way.
+
+Each action has its own line, for example:
+
+| The line | What it does |
+|---|---|
+| `key open F7` | Open and close with F7 instead of N |
+| `key second G` | The second action on G instead of X |
+| `pad hold LB` | Open with LB + down instead of RB + down |
+| `pad do Y` | Y does what A did (and A takes Y's job) |
 Key names: A to Z, 0 to 9, F1 to F24, NUM0 to NUM9, `` [ ] / ; = , - . ` \ ' ``, INSERT, DELETE, HOME, END.
 Buttons: A B X Y LB RB LT RT LS RS VIEW MENU UP DOWN LEFT RIGHT. A line that makes no sense is skipped.
+
+Two actions can't share a key: if you give one a key another already has, the two swap.
 
 These always keep their job, so you can't lock yourself out: the arrows, Enter, Space, Esc, Backspace and Tab, and the d-pad
 on the screen. The hints on screen show your own keys.
